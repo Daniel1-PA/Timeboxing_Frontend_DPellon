@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0d1117;          
+  --surface: #161b22;     
+  --border: #2d333b;      
+  --accent: #3b82f6;      
+  --accent-dark: #2563eb; 
+  --text: #f9fafb;        
+  --text-muted: #9ca3af;  
+  --danger: #ef4444;      
+  --success: #22c55e;     
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+input, textarea, select {
+  font-family: 'DM Sans', sans-serif;
+}
+
+button {
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
